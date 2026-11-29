@@ -1,7 +1,7 @@
 {
  "privacy_mode": "public",
  "winrate": 0.4444,
- "total_matches": 54,
+ "total_matches": 55,
  "first_match_date": "2026-08-31T00:29:31.000Z",
  "name": "Zattocat",
  "bans": [],
@@ -33,7 +33,7 @@
    },
    {
     "map_name": "de_anubis",
-    "rank": 0
+    "rank": 1
    },
    {
     "map_name": "de_mirage",
@@ -54,38 +54,57 @@
   ]
  },
  "rating": {
-  "aim": 47.2097,
-  "positioning": 36.6928,
-  "utility": 30.9392,
-  "clutch": 0.0969,
-  "opening": -0.0507,
-  "ct_leetify": -0.0143,
-  "t_leetify": -0.0352
+  "aim": 46.4144,
+  "positioning": 38.5908,
+  "utility": 31.7918,
+  "clutch": 0.1041,
+  "opening": -0.0515,
+  "ct_leetify": -0.0099,
+  "t_leetify": -0.0394
  },
  "stats": {
-  "accuracy_enemy_spotted": 39.7777,
-  "accuracy_head": 9.4282,
-  "counter_strafing_good_shots_ratio": 72.8337,
-  "ct_opening_aggression_success_rate": 32.2543,
-  "ct_opening_duel_success_percentage": 31.055,
-  "flashbang_hit_foe_avg_duration": 2.3766,
-  "flashbang_hit_foe_per_flashbang": 0.4122,
-  "flashbang_hit_friend_per_flashbang": 0.3049,
-  "flashbang_leading_to_kill": 3.5109,
-  "flashbang_thrown": 10.3273,
-  "he_foes_damage_avg": 4.2783,
-  "he_friends_damage_avg": 2.4444,
-  "preaim": 13.0133,
-  "reaction_time_ms": 613.9478,
-  "spray_accuracy": 35.9693,
-  "t_opening_aggression_success_rate": 21.4029,
-  "t_opening_duel_success_percentage": 18.1054,
-  "traded_deaths_success_percentage": 56.4997,
-  "trade_kill_opportunities_per_round": 0.22,
-  "trade_kills_success_percentage": 50.2406,
-  "utility_on_death_avg": 327.4694
+  "accuracy_enemy_spotted": 39.3122,
+  "accuracy_head": 9.416,
+  "counter_strafing_good_shots_ratio": 73.417,
+  "ct_opening_aggression_success_rate": 35.4241,
+  "ct_opening_duel_success_percentage": 34.2624,
+  "flashbang_hit_foe_avg_duration": 2.4153,
+  "flashbang_hit_foe_per_flashbang": 0.4185,
+  "flashbang_hit_friend_per_flashbang": 0.315,
+  "flashbang_leading_to_kill": 3.6466,
+  "flashbang_thrown": 10.6516,
+  "he_foes_damage_avg": 4.5502,
+  "he_friends_damage_avg": 2.4456,
+  "preaim": 13.0952,
+  "reaction_time_ms": 611.4303,
+  "spray_accuracy": 35.3514,
+  "t_opening_aggression_success_rate": 19.6864,
+  "t_opening_duel_success_percentage": 20.6736,
+  "traded_deaths_success_percentage": 56.8185,
+  "trade_kill_opportunities_per_round": 0.2249,
+  "trade_kills_success_percentage": 49.8597,
+  "utility_on_death_avg": 318.1202
  },
  "recent_matches": [
+  {
+   "id": "241c8f7b-b305-45cf-9365-67475a74e429",
+   "finished_at": "2026-11-29T20:11:44.000Z",
+   "data_source": "matchmaking",
+   "outcome": "win",
+   "rank": 1,
+   "rank_type": 12,
+   "map_name": "de_anubis",
+   "leetify_rating": 0.0274,
+   "score": [
+    13,
+    11
+   ],
+   "preaim": 16.05,
+   "reaction_time_ms": 578,
+   "accuracy_enemy_spotted": 36.97,
+   "accuracy_head": 10.53,
+   "spray_accuracy": 37.74
+  },
   {
    "id": "04bd382e-13ab-4cfe-85c3-a3b596b556b1",
    "finished_at": "2026-11-28T22:51:34.000Z",
@@ -1116,7 +1135,7 @@
  "recent_teammates": [
   {
    "steam64_id": "76561199046614236",
-   "recent_matches_count": 12
+   "recent_matches_count": 13
   }
  ]
 }
